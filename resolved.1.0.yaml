@@ -404,7 +404,7 @@ components:
       style: form
       explode: true
       schema:
-        $ref: '#/components/schemas/dateType'
+        $ref: "#/components/schemas/dateType"
       example: 2023-01-01
     utr:
       name: utr
